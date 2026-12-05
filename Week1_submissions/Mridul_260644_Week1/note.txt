@@ -1,0 +1,6 @@
+Link for Github repo: https://github.com/Rishi-mridul-tiwari/helmetwatch-mridul
+
+On the "Almost done!" commit the script displayed a (-215: Assertion Failed) error.
+Once dog.mp4 reaches its last frame, capture.read() returns ret = False and frame = None.
+Because of not checking if not ret: break, the loop keeps going and crashes on imshow.
+This was fixed easily by adding the check if not ret: break
