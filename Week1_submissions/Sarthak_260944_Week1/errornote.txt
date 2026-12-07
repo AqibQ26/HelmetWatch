@@ -1,0 +1,6 @@
+Error Encountered:
+1] When making my initial commit in GitHub Desktop, I hit an "Author identity unknown" fatal error because Git did not have a user name or email configured.
+2] The code ran naturally but showed import cv2 as a problem
+How I Fixed It:
+1] I opened File > Options > Git in GitHub Desktop (which runs git config --global user.name and user.email), saved my name and GitHub email, and successfully committed my changes.
+2] more recent version of python was installed in my pc
